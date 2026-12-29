@@ -1,0 +1,24 @@
+{
+    "name": "@wraith13/thoth-tally",
+    "version": "0.0.0",
+    "description": "Secret sharing and secret splitting web app that supports plain text and files",
+    "scripts": {
+        "build all": "node ./build.js ../build.json all",
+        "build script": "tsc -p ./script/tsconfig.json",
+        "build html": "node ./build.js ../build.json html"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/wraith13/thoth-tally.git"
+    },
+    "author": "wraith13",
+    "license": "BSL-1.0",
+    "bugs": {
+        "url": "https://github.com/wraith13/thoth-tally/issues"
+    },
+    "homepage": "https://github.com/wraith13/thoth-tally/#readme",
+    "devDependencies": {
+        "@types/node": "^26.6.12",
+        "typescript": "^7.1.2"
+    }
+}
